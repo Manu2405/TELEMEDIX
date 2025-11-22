@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "874685325562",
+    "project_id": "sensorfinal-67c42",
+    "storage_bucket": "sensorfinal-67c42.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:874685325562:android:03cf5fbe5ecc2578902943",
+        "android_client_info": {
+          "package_name": "com.example.brayanfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6as8i9WMq5J2bcUUzJnQR69dVJlFDp_k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
